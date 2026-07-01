@@ -1,0 +1,8 @@
+{
+  "name": "Smart Task Manager",
+  "description": "A modern, efficient task management application with priority levels, categories, and real-time synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

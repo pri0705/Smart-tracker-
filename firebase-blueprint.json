@@ -1,0 +1,56 @@
+{
+  "entities": {
+    "Task": {
+      "title": "Task",
+      "description": "A single task in the manager",
+      "type": "object",
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "The name of the task"
+        },
+        "description": {
+          "type": "string",
+          "description": "Detailed description of the task"
+        },
+        "completed": {
+          "type": "boolean",
+          "description": "Whether the task is finished"
+        },
+        "priority": {
+          "type": "string",
+          "enum": ["low", "medium", "high"],
+          "description": "Priority level"
+        },
+        "category": {
+          "type": "string",
+          "description": "Task category (e.g., Work, Personal, Shopping)"
+        },
+        "dueDate": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Optional deadline"
+        },
+        "userId": {
+          "type": "string",
+          "description": "ID of the user who owns this task"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["title", "completed", "priority", "userId", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "tasks/{taskId}": {
+      "schema": "Task",
+      "description": "User tasks"
+    }
+  }
+}
